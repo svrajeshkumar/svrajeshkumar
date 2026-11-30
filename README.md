@@ -90,8 +90,4 @@ Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry,
 
 # 📊 GitHub Stats:
 ![](https://github-readme-stats.vercel.app/api?username=svrajeshkumar&theme=radical&hide_border=false&include_all_commits=true&count_private=true)<br/>
-![](https://nirzak-streak-stats.vercel.app/?user=svrajeshkumar&theme=radical&hide_border=false)<br/>
 ![](https://github-readme-stats.vercel.app/api/top-langs/?username=svrajeshkumar&theme=radical&hide_border=false&include_all_commits=true&count_private=true&layout=compact)
-
----
-[![](https://visitcount.itsvg.in/api?id=svrajeshkumar&icon=0&color=0)](https://visitcount.itsvg.in)
