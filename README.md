@@ -12,7 +12,7 @@ Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry,
 </p>
 
 ## 🌐 Find Me:
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/rajesh-shavi-b7646013/)
+[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2)](https://www.linkedin.com/in/rajesh-kumar-shavi-vasantha-1a4969452/)
 [![Email](https://img.shields.io/badge/Email-0078D4?logo=microsoft-outlook&logoColor=white)](mailto:sv_rajesh_kumar@outlook.com)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=hJqjeQ4AAAAJ&hl=en)
 [![Website](https://img.shields.io/badge/Website-000000)](https://www.rkshavi.com/)
