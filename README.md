@@ -8,7 +8,7 @@ I'm a solution architect who still writes and ships production code. Over 20+ ye
 </p>
 
 <p align="justify">
-Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry, a computer-vision exception workflow for US FDA DSCSA drug-traceability compliance, a vision-based returns system that identifies individual pill bottles and posts them to the WMS, and on-device vision for AR smart glasses in warehouse picking. Before that I spent 15 years at BMC Software on BMC Helix and PATROL Agent, working on performance engineering, ITSM/CMDB integrations and pipelines, and grew from engineer to leading teams of up to 25. I hold 4 granted patents in applied ML and am pursuing a part-time PhD in Computer Vision at EIMT.
+Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry, a computer-vision exception workflow for US FDA DSCSA drug-traceability compliance, a vision-based returns system that identifies individual pill bottles and posts them to the WMS, and on-device vision for AR smart glasses in warehouse picking. Before that I spent 15 years at BMC Software on BMC Helix and PATROL Agent, working on performance engineering, ITSM/CMDB integrations and pipelines, and grew from engineer to leading teams of up to 25. I hold 4 granted patents in applied ML, have 2 further UK patent applications pending (generative-AI inference and ETRM commodity data lineage), and am pursuing a part-time PhD in Computer Vision at EIMT.
 </p>
 
 ## 🌐 Find Me:
@@ -77,6 +77,9 @@ Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry,
 
 ## 🏅 Patents, Education & Certifications
 - **4 granted patents** in applied ML and healthcare, including *Methods for Inventory Management (Healthcare)* and *System and Method for Bio-Medical Samples Identification and Resource Optimisation*
+- 📄 **2 UK patent applications filed (patent pending)**, sole inventor:
+  - *System and Method for Verification-Gated Adaptive Allocation of Inference Resources to a Generative Language Model Using a Deterministic Computation Engine* – [GB2629268.0](https://www.search-for-intellectual-property.service.gov.uk/GB2629268.0) (filed 8 Dec 2026)
+  - *Incremental Quantity-Conservation Lineage System and Method for Localising Data Inconsistencies Across Heterogeneous Commodity Data Systems* – [GB2629103.9](https://www.search-for-intellectual-property.service.gov.uk/GB2629103.9) (filed 5 Dec 2026)
 - 🎓 **PhD in Computer Vision** (part-time, in progress) – EIMT
 - 🎓 **MSc Big Data, Machine Learning and AI** – Edge Hill University, UK
 - 🎓 **Applied Data Science** – University of Oxford
