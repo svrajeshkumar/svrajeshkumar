@@ -8,7 +8,7 @@ I'm a solution architect who still writes and ships production code. Over 20+ ye
 </p>
 
 <p align="justify">
-Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry, a computer-vision exception workflow for US FDA DSCSA drug-traceability compliance, a vision-based returns system that identifies individual pill bottles and posts them to the WMS, and on-device vision for AR smart glasses in warehouse picking. Before that I spent 15 years at BMC Software on BMC Helix and PATROL Agent, working on performance engineering, ITSM/CMDB integrations and pipelines, and grew from engineer to leading teams of up to 25. I have 4 patent applications pending (2 in the UK on generative-AI inference and ETRM commodity data lineage, and 2 in India on AI-driven skincare), have published two books (<i>Intelligent ETRM</i> and <i>Prometheus – Quick Start Guide</i>), and am pursuing a part-time PhD in Computer Vision at EIMT.
+Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry, a computer-vision exception workflow for US FDA DSCSA drug-traceability compliance, a vision-based returns system that identifies individual pill bottles and posts them to the WMS, and on-device vision for AR smart glasses in warehouse picking. Before that I spent 15 years at BMC Software on BMC Helix and PATROL Agent, working on performance engineering, ITSM/CMDB integrations and pipelines, and grew from engineer to leading teams of up to 25. I have 4 patent applications pending (2 in the UK on generative-AI inference and ETRM commodity data lineage, and 2 in India on AI-driven skincare), have published three books (<i>Intelligent ETRM</i>, <i>Vision LLM Engineering</i> and <i>Prometheus – Quick Start Guide</i>), and am pursuing a part-time PhD in Computer Vision at EIMT.
 </p>
 
 ## 🌐 Find Me:
@@ -77,6 +77,7 @@ Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry,
 
 ## 📚 Books
 - [**Intelligent ETRM: An Insider's Playbook for Applying AI to Energy Trading and Risk Systems in Power and Gas**](https://www.amazon.co.uk/dp/B0HWJQFJ7N)
+- **Vision LLM Engineering** – [Kindle eBook](https://www.amazon.in/dp/B0HXVY8694) · [Paperback](https://www.amazon.co.uk/dp/B0HXVP3QLX)
 - [**Prometheus – Quick Start Guide: Prometheus – open-source monitoring solution**](https://www.amazon.co.uk/dp/B0HWK43183)
 
 ## 🏅 Patents, Education & Certifications
