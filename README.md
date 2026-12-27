@@ -8,6 +8,10 @@ I'm a solution architect who still writes and ships production code. Over 20+ ye
 </p>
 
 <p align="justify">
+At GBR Group (Canary Wharf, London) I am technical lead and architect of <b>Kestrel</b>, an Endur-style energy trading and risk management (ETRM) platform. It began as a training and simulation platform and now runs in two editions: Kestrel Academy, which trains ETRM support, BA, test and developer staff, and a production edition being rolled out for a customer's live trading operations. I design and build its AI.
+</p>
+
+<p align="justify">
 Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry, a computer-vision exception workflow for US FDA DSCSA drug-traceability compliance, a vision-based returns system that identifies individual pill bottles and posts them to the WMS, and on-device vision for AR smart glasses in warehouse picking. Before that I spent 15 years at BMC Software on BMC Helix and PATROL Agent, working on performance engineering, ITSM/CMDB integrations and pipelines, and grew from engineer to leading teams of up to 25. I have 4 patent applications pending (2 in the UK on generative-AI inference and ETRM commodity data lineage, and 2 in India on AI-driven skincare), have published three books (<i>Intelligent ETRM</i>, <i>Vision LLM Engineering</i> and <i>Prometheus – Quick Start Guide</i>), and am pursuing a part-time PhD in Computer Vision at EIMT.
 </p>
 
@@ -16,6 +20,17 @@ Recent work includes an enterprise multi-agent AI assistant on Azure AI Foundry,
 [![Email](https://img.shields.io/badge/Email-0078D4?logo=microsoft-outlook&logoColor=white)](mailto:sv_rajesh_kumar@outlook.com)
 [![Google Scholar](https://img.shields.io/badge/Google%20Scholar-4285F4?logo=google-scholar&logoColor=white)](https://scholar.google.com/citations?user=hJqjeQ4AAAAJ&hl=en)
 [![Website](https://img.shields.io/badge/Website-000000)](https://www.rkshavi.com/)
+
+## ⚡ Kestrel ETRM: AI inside an energy trading platform
+| Capability | What it does | Stack |
+|---|---|---|
+| **Explainable AI trading assistant** (new, Dec 2026) | Forecasts GB power prices with calibrated P10/P50/P90 bands, turns them into battery charge, discharge or hold decisions, and shows which market drivers moved each decision. A small language model on the customer's own machines writes a plain-English explanation, and its figures are checked against the engine before it is shown | Java 21 · gradient-boosted quantile models · exact TreeSHAP · conformal calibration · llama.cpp · Qwen2.5-1.5B (Apache-2.0) |
+| **Quantity lineage** (patent pending, GB2629103.9) | Finds where a commodity quantity went wrong across trading, scheduling, metering, allocation and settlement | Java 21 · PostgreSQL |
+| **Live market data** | Half-hourly GB power index from Elexon BMRS, loaded by the end-of-day batch with late-data alerts | Spring Boot · REST |
+| **Platform** | Trade capture to settlement, VaR, credit, REMIT, workflow approvals and an Endur-style scripting layer; built, tested and deployed to Azure automatically | Spring Boot 4 · Java 21 · PostgreSQL · Keycloak · Flowable · React · GitHub Actions · Azure |
+
+A research paper on the trading assistant's method is being prepared for Springer Nature.
+Kestrel is modelled on Endur's OpenJVS and OpenComponents and is not affiliated with ION Group or Openlink. The Kestrel source is private.
 
 ## 🚀 Featured Work
 | Project | What it does | Stack |
